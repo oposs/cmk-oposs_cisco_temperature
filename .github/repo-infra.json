@@ -10,5 +10,6 @@
   ],
   "release_assets": [
     "oposs_cisco_temperature-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Gauge"
 }
