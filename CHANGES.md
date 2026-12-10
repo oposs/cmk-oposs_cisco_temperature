@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Fixed
 
+- Release 0.5.2 never reached the Checkmk Exchange: the Exchange refused it with "The description field must not contain HTML markup.". This release uploads the plugin as oposs-cisco-temperature.
+
 ## 0.5.2 - 2026-12-10
 
 ### Changed
