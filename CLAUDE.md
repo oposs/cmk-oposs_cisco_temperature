@@ -1,7 +1,7 @@
 # cmk-oposs_cisco_temperature
 
 Enhanced Cisco temperature, DOM and power supply SNMP monitoring.
-Full v2 rewrite of legacy cisco_temperature override from oegig-plugins.
+Full v2 rewrite of a legacy cisco_temperature override.
 
 ## Components
 
